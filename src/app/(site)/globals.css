@@ -1558,7 +1558,8 @@ footer {
     }
 
     a {
-      color: var(--primary-color);
+      color: white;
+      font-weight: 600;
     }
   }
 
